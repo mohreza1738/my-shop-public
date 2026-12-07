@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فروشگاه من</title>
+
+    <link rel="stylesheet" href="my-shop.css">
+</head>
+<body>
+
+    <header>
+    <h1 data-i18n="siteTitle">فروشگاه من</h1>
+    <nav>
+    <a href="#" data-i18n="home">خانه</a>
+    <a href="#" data-i18n="product">محصولات</a>
+    <a href="#" data-i18n="about">در باره ما</a>
+    <a href="#" data-i18n="contact">تماس با ما</a>
+ <span class="cart-status">
+
+    <span data-i18n="cartLabel">سبد خرید:</span>
+    <strong id="cart-count">0</strong>
+
+    |
+
+    <span data-i18n="headerTotalLabel">مبلغ کل:</span>
+    <strong id="cart-total-price">0</strong>
+
+    <span data-i18n="currency">تومان</span>
+
+</span>
+</nav>
+   <div class="language-switch">
+
+    <button type="button" id="lang-fa">
+        فارسی
+    </button>
+
+    <button type="button" id="lang-en">
+        English
+    </button>
+
+</div>
+</header>
+<main>
+    <section class="hero">
+       <h2 data-i18n="welcomeTitle">
+    به فروشگاه ما خوش آمدید
+</h2>
+
+<p data-i18n="heroDescription">
+    جدیدترین محصولات را با بهترین قیمت تهیه کنید.
+</p>
+
+<a href="#products" class="shop-button" data-i18n="viewProducts">
+    مشاهده محصولات
+</a>
+    </section>
+  <section id="products" class="products-section">
+    <h2 data-i18n="productsTitle">محصولات فروشگاه</h2>
+   <div class="products-container">
+
+   <div class="product-card" data-price="2500000">
+    <h3 data-i18n="electricBrush">مسواک برقی</h3>
+   <div class="product-image">
+    <img src="IMAGES/toothbrush.png" alt="مسواک برقی">
+</div>
+       <p class="product-description" data-i18n="electricBrushDescription">
+    مسواک برقی با قابلیت تنظیم سرعت
+</p>
+        <p class="product-price" data-i18n="electricBrushPrice">
+    ۲٬۵۰۰٬۰۰۰ تومان
+    </p>
+        <p class="product-quantity">
+    <span data-i18n="selectedQuantity">تعداد انتخاب‌شده:</span>
+    <strong class="quantity-count">0</strong>
+</p>
+   
+   
+
+<p class="product-subtotal">
+    <span data-i18n="productSubtotal">جمع این محصول:</span>
+    <strong class="product-total">0</strong>
+    <span data-i18n="currency">تومان</span>
+</p>
+
+<button data-i18n="addToCart">
+    افزودن به سبد خرید
+</button>
+    
+
+        
+    </div>
+
+   <div class="product-card" data-price="450000">
+   <h3 data-i18n="replacementHeads">سری یدک مسواک</h3>
+    <div class="product-image">
+    <img src="IMAGES/brush-heads.jpg" alt="سری یدک مسواک برقی">
+</div>
+       <p class="product-description" data-i18n="replacementDescription">
+    بسته دو عددی سری جایگزین
+</p>
+       <p class="product-price" data-i18n="replacementHeadsPrice">
+    ۴۵۰٬۰۰۰ تومان
+    </p>
+       <p class="product-quantity">
+    <span data-i18n="selectedQuantity">تعداد انتخاب‌شده:</span>
+    <strong class="quantity-count">0</strong>
+</p>
+   <p class="product-subtotal">
+    <span data-i18n="productSubtotal">جمع این محصول:</span>
+    <strong class="product-total">0</strong>
+    <span data-i18n="currency">تومان</span>
+</p>
+      <button data-i18n="addToCart">
+    افزودن به سبد خرید
+</button>
+    </div>
+
+   <div class="product-card" data-price="1800000">
+   <h3 data-i18n="bluetoothHeadphones">هندزفری بلوتوث</h3>
+       <div class="product-image">
+    <img src="IMAGES/handsfree.jpg" alt="هندزفری بلوتوث">
+</div>
+        <p class="product-description" data-i18n="headphonesDescription">
+    هندزفری بی‌سیم با کیفیت صدای بالا
+</p>
+        <p class="product-price" data-i18n="headphonesPrice">
+    ۱٬۸۰۰٬۰۰۰ تومان
+</p>
+      <p class="product-quantity">
+    <span data-i18n="selectedQuantity">تعداد انتخاب‌شده:</span>
+    <strong class="quantity-count">0</strong>
+</p>
+   <p class="product-subtotal">
+    <span data-i18n="productSubtotal">جمع این محصول:</span>
+    <strong class="product-total">0</strong>
+    <span data-i18n="currency">تومان</span>
+</p>
+      <button data-i18n="addToCart">
+    افزودن به سبد خرید
+</button>
+    </div>
+
+</div>
+</section>
+<section class="cart-details">
+
+    <h2 data-i18n="cartTitle">جزئیات سبد خرید</h2>
+
+    <ul id="cart-items">
+    <li data-i18n="emptyCart">هنوز محصولی انتخاب نشده است.</li>
+    </ul>
+   <hr>
+
+<p class="cart-summary">
+    <span data-i18n="cartTotalLabel">جمع کل سبد خرید:</span>
+    <strong id="cart-summary-total">0</strong>
+    <span data-i18n="currency">تومان</span>
+</p>
+
+</section>
+</main>
+<footer>
+    <p data-i18n="footerRights">
+        تمام حقوق این فروشگاه محفوظ است.
+    </p>
+
+    <p>
+        <span data-i18n="footerContact">تماس با ما:</span>
+        09120000000
+    </p>
+</footer>
+<script src="my-shop.js"></script>
+</body>
+</html>
